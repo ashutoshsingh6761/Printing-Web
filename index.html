@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashu Printing Shop - Bhubaneswar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Ashu Printing Shop</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="darkmode-toggle" id="darkmodeToggle" aria-label="Toggle dark mode">
+                        🌓
+                    </button>
+                </li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Your Reliable Printing Partner in Bhubaneswar</h1>
+                <p>High-quality prints, fast service, affordable prices.</p>
+                <a href="#contact" class="cta">Get a Quote</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=700&q=80" alt="Printing Machine" class="hero-img">
+        </section>
+
+        <section class="services" id="services">
+            <h2>Our Services</h2>
+            <div class="services-list">
+                <div class="service-item">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Business Card Printing">
+                    <h3>Business Card Printing</h3>
+                    <p>Professional, high-quality business cards with various finishes and textures.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Flyers and Brochures">
+                    <h3>Flyers &amp; Brochures</h3>
+                    <p>Sharp, colorful flyers and brochures for all your promotional needs.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Large Format Printing">
+                    <h3>Large Format Printing</h3>
+                    <p>Posters, banners, and signage for events, shops, and presentations.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Custom Printing">
+                    <h3>Custom Printing</h3>
+                    <p>T-shirts, mugs, and custom merchandise for businesses and celebrations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1526178613658-3e61c86ed1c5?auto=format&fit=crop&w=400&q=80" alt="Printed Posters">
+                <img src="https://images.unsplash.com/photo-1473187983305-f615310e7daa?auto=format&fit=crop&w=400&q=80" alt="Shop Interior">
+                <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=400&q=80" alt="Flyers Design">
+                <img src="https://images.unsplash.com/photo-1468449032589-876ed4b3ef5b?auto=format&fit=crop&w=400&q=80" alt="Business Cards">
+            </div>
+        </section>
+
+        <section class="location" id="location">
+            <h2>Our Location</h2>
+            <div class="location-content">
+                <p>Visit us at:<br>
+                    Plot 123, Main Road, Bhubaneswar, Odisha - 751001
+                </p>
+                <iframe 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=85.8181,20.2961,85.8401,20.3161&amp;layer=mapnik" 
+                    style="border:1px solid #555;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    width="100%" height="300"></iframe>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <textarea name="message" rows="5" placeholder="Your Message..." required></textarea>
+                <button type="submit" class="cta">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Ashu Printing Shop | Bhubaneswar</p>
+            <p>Made with 🖨️ by Abhi</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
